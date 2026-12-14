@@ -86,4 +86,4 @@ The notebook expects `f1_strategy_final_dataset.csv` in the same folder. [Add a 
 
 ## Team
 
-Course project, [course code], American University of Sharjah. Team: Anshuman Lawhale, [teammates]. My contributions: [e.g. preprocessing, classification models].
+Course project, CMP420, American University of Sharjah. Team: Anshuman Lawhale, Aaditya Agarwal, Sidhanth Menon, Zeerak Kamil. My contributions: preprocessing, classification models.
